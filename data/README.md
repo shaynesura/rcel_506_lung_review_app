@@ -3,7 +3,9 @@
 The raw `OPOReferrals.csv` file is intentionally excluded from this deployable
 application package. It contains donor-level referral records and should not be
 published without explicit authorization from the data owner and course
-instructor.
+instructor. 
+
+The original dataset is shared with course instructor through google drive.
 
 The included `artifacts/lung_nonutilization_bundle.joblib` file is sufficient to
 run the Streamlit application. Authorized reviewers who need to reproduce model
