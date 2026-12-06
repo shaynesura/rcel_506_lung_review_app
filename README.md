@@ -73,14 +73,7 @@ permutation importance, and saves the Streamlit model bundle.
 
 ## Deploy on Streamlit Community Cloud
 
-1. Push this folder to a GitHub repository.
-2. Sign in to Streamlit Community Cloud.
-3. Select **Create app** and choose the GitHub repository.
-4. Set the entry point to `app.py`.
-5. Deploy and copy the public application URL.
-6. Add that URL to the executive README in the main RCEL 506 repository.
-
-No secrets or raw dataset are required by the deployed application.
+https://s8yppewnowumh2c7as7b9k.streamlit.app/ 
 
 ## Scope limitations
 
