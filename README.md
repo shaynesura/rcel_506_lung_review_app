@@ -71,7 +71,7 @@ This command recreates the cohort, performs the same stratified 80/20 split,
 fits the selected hyperparameters, evaluates the held-out test set, calculates
 permutation importance, and saves the Streamlit model bundle.
 
-## Deploy on Streamlit Community Cloud
+## Live Streamlit Application
 
 https://s8yppewnowumh2c7as7b9k.streamlit.app/ 
 
