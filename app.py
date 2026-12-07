@@ -8,7 +8,7 @@ import streamlit as st
 
 
 APP_DIR = Path(__file__).resolve().parent
-BUNDLE_PATH = APP_DIR / "artifacts" / "lung_nonutilization_bundle.joblib"
+BUNDLE_PATH = APP_DIR / "lung_nonutilization_bundle.joblib"
 
 
 st.set_page_config(
