@@ -37,7 +37,7 @@ demonstrated. Those outcomes would require prospective validation.
 
 ## Data and cohort
 
-The source file contains 133,101 anonymized OPO referral records from 2015-2021.
+The source file (can be found in data folder of repository) contains 133,101 anonymized OPO referral records from 2015-2021.
 The model cohort includes 3,593 unique donors with at least one recorded lung
 outcome:
 
