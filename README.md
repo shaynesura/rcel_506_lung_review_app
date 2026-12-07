@@ -48,8 +48,7 @@ outcome:
 
 Impossible physical measurements were converted to missing values, BMI was
 calculated from height and weight, and missing values were handled inside the
-machine-learning pipeline. Patient identifiers and organ-outcome fields were
-excluded from the model inputs.
+machine-learning pipeline. 
 
 ## Modeling approach
 
@@ -140,12 +139,9 @@ source and run:
 python train_model.py --data /path/to/OPOReferrals.csv
 ```
 
-The raw donor-level dataset is intentionally excluded from this public
-repository. See `data/README.md` for access instructions.
 
 ## Limitations
 
-- The model cohort excludes referrals without a recorded lung outcome.
 - Nonutilization does not prove medical suitability or preventable discard.
 - OPO was the strongest predictor, limiting claims about transfer to unseen OPOs.
 - Random splitting does not establish future-year performance.
