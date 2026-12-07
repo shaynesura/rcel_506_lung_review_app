@@ -178,7 +178,7 @@ def main():
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("artifacts/lung_nonutilization_bundle.joblib"),
+        default=Path("lung_nonutilization_bundle.joblib"),
         help="Output path for the deployable model bundle.",
     )
     args = parser.parse_args()
