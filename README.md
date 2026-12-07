@@ -152,9 +152,7 @@ python train_model.py --data /path/to/OPOReferrals.csv
 
 O.W.L.E.T.-AI assisted with code scaffolding, debugging, visualization,
 statistical evaluation, documentation, and deployment. All recommendations were
-reviewed by the Engineering Manager. The one-page performance evaluation in
-`reports/` documents accepted recommendations, strategic redirections, and the
-final management decision.
+reviewed by the Engineering Manager. The one-page performance evaluation is labelled OWLET AI Job Performance.pdf
 
 ## AI use Disclosure
 
