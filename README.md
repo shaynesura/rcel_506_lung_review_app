@@ -112,14 +112,9 @@ differences. These values measure predictive contribution, not causation.
 ├── MODEL_CARD.md
 ├── data/
 │   └── Dataset Link
-├── notebooks/
-│   └── RCEL506_Final_Notebook.ipynb
-├── presentation/
-│   └── RCEL506_Final_Presentation.pdf
-└── reports/
-    ├── OWLET_AI_Performance_Evaluation.pdf
-    ├── owlet_metrics.csv
-    └── generate_owlet_report.py
+├── Final_RCEL506Code.ipynb
+├── RCEL506_Final_Presentation.pdf
+└── OWLET AI Job Performance Report
 ```
 
 ## Run the Streamlit application locally
